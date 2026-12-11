@@ -1,4 +1,10 @@
-## Hi there 👋
+## Hi, I'm Aayush Makhija
+
+-  < / > My father taught me how to code when I was 12, and I never stopped.
+-  ☁️ I am currently exploring data engineering and cloud fundamentals
+-  Open to work in backend development and data-centred engineering roles.
+-  You can check out my LinkedIn profile: [Aayush Makhija](https://www.linkedin.com/in/aayush-makhija-80a641253/)
+-  Portfolio: https://aayush-makhija.github.io/
 
 <!--
 **aayush-makhija/aayush-makhija** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
